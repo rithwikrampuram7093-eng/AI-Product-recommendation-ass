@@ -1,0 +1,6 @@
+{
+  "name": "AI Product Recommendation Assistant",
+  "description": "An interactive prototype that recommends specialized cleaning products based on customer requirements (hotels, schools, hospitals, offices) and optimizes order values through intelligent upselling, including an interactive Python script explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
